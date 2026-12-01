@@ -26,11 +26,11 @@ Total: **25,267** lines of code across **163** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.8 / 10**
+Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 5/13 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 4/13 approved changesets -- score normalized to 3
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.49.0` (2026-11-12)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 2,705 · **Forks**: 198 · **Open issues**: 242 · **Contributors**: 97
+- **Stars**: 2,706 · **Forks**: 198 · **Open issues**: 242 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 165 · **Merged PRs**: 787 · **Open PRs**: 19 · **Closed issues**: 233 · **Open issues**: 9 · **Commits**: 1363
+- **Releases**: 165 · **Merged PRs**: 788 · **Open PRs**: 21 · **Closed issues**: 233 · **Open issues**: 9 · **Commits**: 1364
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 21 | 11 | 0 | 5 | 24 |
-| last60d | 2026-10-01 | 2 | 39 | 14 | 3 | 5 | 49 |
-| 90d | 2026-09-01 | 2 | 50 | 14 | 4 | 5 | 59 |
-| last180d | 2026-06-03 | 3 | 78 | 15 | 9 | 5 | 99 |
-| 360d | 2025-12-05 | 12 | 139 | 18 | 23 | 6 | 206 |
-| last720d | 2024-12-10 | 22 | 227 | 18 | 40 | 6 | 335 |
+| 30d | 2026-11-01 | 1 | 22 | 13 | 0 | 5 | 25 |
+| last60d | 2026-10-02 | 2 | 40 | 16 | 2 | 5 | 50 |
+| 90d | 2026-09-02 | 2 | 51 | 16 | 4 | 5 | 60 |
+| last180d | 2026-06-04 | 3 | 79 | 17 | 9 | 5 | 100 |
+| 360d | 2025-12-06 | 12 | 140 | 20 | 23 | 6 | 207 |
+| last720d | 2024-12-11 | 22 | 228 | 20 | 40 | 6 | 336 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:48:24Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:01:49Z._
