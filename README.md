@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.49.0` (2026-11-12)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 2,705 · **Forks**: 198 · **Open issues**: 242 · **Contributors**: 97
+- **Stars**: 2,703 · **Forks**: 198 · **Open issues**: 243 · **Contributors**: 97
 
 ## Totals (cumulative)
 
-- **Releases**: 165 · **Merged PRs**: 792 · **Open PRs**: 18 · **Closed issues**: 233 · **Open issues**: 9 · **Commits**: 1368
+- **Releases**: 165 · **Merged PRs**: 793 · **Open PRs**: 19 · **Closed issues**: 233 · **Open issues**: 10 · **Commits**: 1369
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 24 | 10 | 0 | 5 | 29 |
-| last60d | 2026-10-05 | 2 | 42 | 13 | 2 | 5 | 54 |
-| 90d | 2026-09-05 | 2 | 55 | 13 | 4 | 5 | 64 |
-| last180d | 2026-06-07 | 3 | 83 | 14 | 9 | 5 | 104 |
-| 360d | 2025-12-09 | 12 | 143 | 17 | 23 | 6 | 211 |
-| last720d | 2024-12-14 | 22 | 231 | 17 | 40 | 6 | 339 |
+| 30d | 2026-11-05 | 1 | 25 | 11 | 0 | 6 | 30 |
+| last60d | 2026-10-06 | 2 | 43 | 14 | 2 | 6 | 55 |
+| 90d | 2026-09-06 | 2 | 56 | 14 | 4 | 6 | 65 |
+| last180d | 2026-06-08 | 3 | 83 | 15 | 9 | 6 | 105 |
+| 360d | 2025-12-10 | 12 | 144 | 18 | 23 | 7 | 212 |
+| last720d | 2024-12-15 | 22 | 232 | 18 | 40 | 7 | 340 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:38:43Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:07:22Z._
