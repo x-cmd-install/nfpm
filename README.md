@@ -14,11 +14,11 @@ x install nfpm
 
 ## Code insight
 
-Total: **25,267** lines of code across **163** files in the top 5 languages.
+Total: **25,286** lines of code across **163** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 20,206 | 1,204 | 2,520 | 73 |
+| Go | 20,225 | 1,208 | 2,520 | 73 |
 | Yaml | 1,816 | 39 | 52 | 63 |
 | Json | 1,407 | 0 | 0 | 2 |
 | Dockerfile | 784 | 112 | 168 | 11 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.49.0` (2026-11-12)
-- **Last commit**: 2026-12-05
+- **Last commit**: 2026-12-08
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 2,705 · **Forks**: 198 · **Open issues**: 243 · **Contributors**: 97
+- **Stars**: 2,705 · **Forks**: 199 · **Open issues**: 243 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 165 · **Merged PRs**: 794 · **Open PRs**: 18 · **Closed issues**: 234 · **Open issues**: 9 · **Commits**: 1370
+- **Releases**: 165 · **Merged PRs**: 799 · **Open PRs**: 20 · **Closed issues**: 235 · **Open issues**: 8 · **Commits**: 1375
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 26 | 10 | 1 | 5 | 18 |
-| last60d | 2026-10-07 | 2 | 44 | 13 | 3 | 5 | 42 |
-| 90d | 2026-09-07 | 2 | 55 | 13 | 5 | 5 | 62 |
-| last180d | 2026-06-09 | 3 | 84 | 14 | 10 | 5 | 105 |
-| 360d | 2025-12-11 | 12 | 145 | 17 | 24 | 6 | 206 |
-| last720d | 2024-12-16 | 22 | 232 | 17 | 41 | 6 | 341 |
+| 30d | 2026-11-08 | 1 | 31 | 12 | 2 | 4 | 23 |
+| last60d | 2026-10-09 | 2 | 47 | 12 | 4 | 4 | 47 |
+| 90d | 2026-09-09 | 2 | 59 | 15 | 6 | 4 | 67 |
+| last180d | 2026-06-11 | 3 | 89 | 16 | 11 | 4 | 110 |
+| 360d | 2025-12-13 | 12 | 150 | 19 | 25 | 5 | 211 |
+| last720d | 2024-12-18 | 22 | 237 | 19 | 42 | 5 | 345 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:46:00Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:53:51Z._
