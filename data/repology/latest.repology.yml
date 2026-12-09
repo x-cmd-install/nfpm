@@ -1,14 +1,25 @@
-- repo: alpine_3_17
-  subrepo: community
+- repo: nix_stable_25_11
   srcname: nfpm
-  binname: nfpm
   visiblename: nfpm
-  version: 2.22.1
-  origversion: 2.22.1-r4
+  version: 2.43.4
+  origversion: null
   status: outdated
-  summary: a simple apk, Deb and RPM packager without external dependencies
+  summary: Simple deb and rpm packager written in Go
   maintainers:
-    - kdaudt@alpinelinux.org
+    - techknowlogick@gitea.com
+    - carlos@becker.software
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: nfpm
+  visiblename: nfpm
+  version: 2.40.0
+  origversion: null
+  status: outdated
+  summary: Simple deb and rpm packager written in Go
+  maintainers:
+    - techknowlogick@gitea.com
+    - carlos@becker.software
   licenses:
     - MIT
 - repo: alpine_3_18
@@ -18,19 +29,6 @@
   visiblename: nfpm
   version: 2.32.0
   origversion: 2.32.0-r3
-  status: outdated
-  summary: a simple apk, Deb and RPM packager without external dependencies
-  maintainers:
-    - kdaudt@alpinelinux.org
-  licenses:
-    - MIT
-- repo: alpine_3_20
-  subrepo: community
-  srcname: nfpm
-  binname: nfpm
-  visiblename: nfpm
-  version: 2.37.1
-  origversion: 2.37.1-r3
   status: outdated
   summary: a simple apk, Deb and RPM packager without external dependencies
   maintainers:
@@ -50,6 +48,19 @@
     - kdaudt@alpinelinux.org
   licenses:
     - MIT
+- repo: alpine_3_20
+  subrepo: community
+  srcname: nfpm
+  binname: nfpm
+  visiblename: nfpm
+  version: 2.37.1
+  origversion: 2.37.1-r3
+  status: outdated
+  summary: a simple apk, Deb and RPM packager without external dependencies
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
 - repo: alpine_3_21
   subrepo: community
   srcname: nfpm
@@ -148,6 +159,44 @@
   visiblename: nfpm-doc
   version: 2.46.3
   origversion: 2.46.3-r2
+  status: outdated
+  summary: a simple apk, Deb and RPM packager without external dependencies (documentation)
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: nfpm
+  visiblename: nfpm
+  version: 2.42.0
+  origversion: null
+  status: outdated
+  summary: Simple deb and rpm packager written in Go
+  maintainers:
+    - techknowlogick@gitea.com
+    - carlos@becker.software
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nfpm
+  binname: nfpm
+  visiblename: nfpm
+  version: 2.48.0
+  origversion: 2.48.0-r1
+  status: outdated
+  summary: a simple apk, Deb and RPM packager without external dependencies
+  maintainers:
+    - kdaudt@alpinelinux.org
+  licenses:
+    - MIT
+- repo: alpine_3_25
+  subrepo: community
+  srcname: nfpm
+  binname: nfpm-doc
+  visiblename: nfpm-doc
+  version: 2.48.0
+  origversion: 2.48.0-r1
   status: outdated
   summary: a simple apk, Deb and RPM packager without external dependencies (documentation)
   maintainers:
@@ -230,7 +279,7 @@
   binname: nfpm
   visiblename: archivers/nfpm
   version: 2.49.0
-  origversion: null
+  origversion: 2.49.0_2
   status: newest
   summary: Simple deb, rpm and apk packager written in Go
   maintainers:
@@ -285,42 +334,6 @@
     - carlos@becker.software
   licenses:
     - MIT
-- repo: nix_stable_24_11
-  srcname: nfpm
-  visiblename: nfpm
-  version: 2.40.0
-  origversion: null
-  status: outdated
-  summary: Simple deb and rpm packager written in Go
-  maintainers:
-    - techknowlogick@gitea.com
-    - carlos@becker.software
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: nfpm
-  visiblename: nfpm
-  version: 2.42.0
-  origversion: null
-  status: outdated
-  summary: Simple deb and rpm packager written in Go
-  maintainers:
-    - techknowlogick@gitea.com
-    - carlos@becker.software
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: nfpm
-  visiblename: nfpm
-  version: 2.43.4
-  origversion: null
-  status: outdated
-  summary: Simple deb and rpm packager written in Go
-  maintainers:
-    - techknowlogick@gitea.com
-    - carlos@becker.software
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: nfpm
   visiblename: nfpm
@@ -333,12 +346,24 @@
     - carlos@becker.software
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: nfpm
+  visiblename: nfpm
+  version: 2.49.0
+  origversion: null
+  status: newest
+  summary: Simple deb and rpm packager written in Go
+  maintainers:
+    - techknowlogick@gitea.com
+    - carlos@becker.software
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: nfpm
   visiblename: nfpm
-  version: 2.48.0
+  version: 2.49.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Simple deb and rpm packager written in Go
   maintainers:
     - techknowlogick@gitea.com
