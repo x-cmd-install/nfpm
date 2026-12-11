@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 36 | 10 | 2 | 4 | 30 |
-| last60d | 2026-10-11 | 3 | 54 | 10 | 4 | 4 | 54 |
-| 90d | 2026-09-11 | 3 | 66 | 13 | 6 | 4 | 74 |
-| last180d | 2026-06-13 | 4 | 95 | 14 | 11 | 4 | 117 |
-| 360d | 2025-12-15 | 13 | 156 | 17 | 25 | 5 | 218 |
-| last720d | 2024-12-20 | 23 | 243 | 17 | 42 | 5 | 352 |
+| 30d | 2026-11-11 | 2 | 36 | 10 | 2 | 4 | 30 |
+| last60d | 2026-10-12 | 3 | 50 | 10 | 4 | 4 | 54 |
+| 90d | 2026-09-12 | 3 | 66 | 13 | 6 | 4 | 74 |
+| last180d | 2026-06-14 | 4 | 95 | 14 | 11 | 4 | 117 |
+| 360d | 2025-12-16 | 13 | 156 | 17 | 25 | 5 | 218 |
+| last720d | 2024-12-21 | 23 | 243 | 17 | 42 | 5 | 351 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:44:26Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:40:31Z._
