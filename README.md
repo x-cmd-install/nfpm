@@ -14,11 +14,11 @@ x install nfpm
 
 ## Code insight
 
-Total: **25,340** lines of code across **163** files in the top 5 languages.
+Total: **25,356** lines of code across **163** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 20,278 | 1,208 | 2,524 | 73 |
+| Go | 20,294 | 1,209 | 2,524 | 73 |
 | Yaml | 1,816 | 39 | 52 | 63 |
 | Json | 1,407 | 0 | 0 | 2 |
 | Dockerfile | 785 | 112 | 168 | 11 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.49.1` (2026-12-09)
-- **Last commit**: 2026-12-10
+- **Latest**: `v2.49.2` (2026-12-12)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 31
 
 ## Popularity
@@ -52,54 +52,54 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 166 · **Merged PRs**: 806 · **Open PRs**: 18 · **Closed issues**: 235 · **Open issues**: 8 · **Commits**: 1382
+- **Releases**: 167 · **Merged PRs**: 808 · **Open PRs**: 18 · **Closed issues**: 235 · **Open issues**: 8 · **Commits**: 1384
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 36 | 10 | 2 | 4 | 30 |
-| last60d | 2026-10-12 | 3 | 50 | 10 | 4 | 4 | 54 |
-| 90d | 2026-09-12 | 3 | 66 | 13 | 6 | 4 | 74 |
-| last180d | 2026-06-14 | 4 | 95 | 14 | 11 | 4 | 117 |
-| 360d | 2025-12-16 | 13 | 156 | 17 | 25 | 5 | 218 |
-| last720d | 2024-12-21 | 23 | 243 | 17 | 42 | 5 | 351 |
+| 30d | 2026-11-12 | 3 | 31 | 9 | 2 | 4 | 32 |
+| last60d | 2026-10-13 | 3 | 51 | 10 | 4 | 4 | 56 |
+| 90d | 2026-09-13 | 4 | 68 | 13 | 6 | 4 | 76 |
+| last180d | 2026-06-15 | 5 | 95 | 14 | 11 | 4 | 119 |
+| 360d | 2025-12-17 | 14 | 158 | 17 | 25 | 5 | 220 |
+| last720d | 2024-12-22 | 24 | 245 | 17 | 42 | 5 | 353 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/checksums.txt) | 2.7 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/checksums.txt.sigstore.json) | 9.7 KiB | `other` |
-| [nfpm-2.49.1-1.aarch64.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm-2.49.1-1.aarch64.rpm) | 7.1 MiB | `runtime/rpm/aarch64` |
-| [nfpm-2.49.1-1.ppc64le.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm-2.49.1-1.ppc64le.rpm) | 7.1 MiB | `runtime/rpm/ppc64le` |
-| [nfpm-2.49.1-1.s390x.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm-2.49.1-1.s390x.rpm) | 7.7 MiB | `runtime/rpm/s390x` |
-| [nfpm-2.49.1-1.x86_64.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm-2.49.1-1.x86_64.rpm) | 7.9 MiB | `runtime/rpm/x86_64` |
-| [nfpm_2.49.1_aarch64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_aarch64.apk) | 7.2 MiB | `other` |
-| [nfpm_2.49.1_amd64.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_amd64.deb) | 7.7 MiB | `runtime/deb/amd64` |
-| [nfpm_2.49.1_arm64.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_arm64.deb) | 6.9 MiB | `runtime/deb/arm64` |
-| [nfpm_2.49.1_Darwin_arm64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_arm64.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
-| [nfpm_2.49.1_Darwin_arm64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_arm64.tar.gz.sbom.json) | 119.1 KiB | `native/darwin/arm64` |
-| [nfpm_2.49.1_Darwin_x86_64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_x86_64.tar.gz) | 7.8 MiB | `native/darwin/x64` |
-| [nfpm_2.49.1_Darwin_x86_64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_x86_64.tar.gz.sbom.json) | 119.2 KiB | `native/darwin/x64` |
-| [nfpm_2.49.1_Linux_arm64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_arm64.tar.gz) | 6.9 MiB | `native/linux/arm64` |
-| [nfpm_2.49.1_Linux_arm64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_arm64.tar.gz.sbom.json) | 119.0 KiB | `native/linux/arm64` |
-| [nfpm_2.49.1_Linux_ppc64le.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_ppc64le.tar.gz) | 7.0 MiB | `native/unknown` |
-| [nfpm_2.49.1_Linux_ppc64le.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_ppc64le.tar.gz.sbom.json) | 119.2 KiB | `other` |
-| [nfpm_2.49.1_Linux_s390x.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_s390x.tar.gz) | 7.4 MiB | `native/unknown` |
-| [nfpm_2.49.1_Linux_s390x.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_s390x.tar.gz.sbom.json) | 119.0 KiB | `other` |
-| [nfpm_2.49.1_Linux_x86_64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_x86_64.tar.gz) | 7.7 MiB | `native/linux/x64` |
-| [nfpm_2.49.1_Linux_x86_64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_x86_64.tar.gz.sbom.json) | 119.1 KiB | `native/linux/x64` |
-| [nfpm_2.49.1_ppc64el.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_ppc64el.deb) | 7.0 MiB | `runtime/deb/ppc64el` |
-| [nfpm_2.49.1_ppc64le.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_ppc64le.apk) | 7.2 MiB | `other` |
-| [nfpm_2.49.1_s390x.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_s390x.apk) | 7.8 MiB | `other` |
-| [nfpm_2.49.1_s390x.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_s390x.deb) | 7.4 MiB | `runtime/deb/s390x` |
-| [nfpm_2.49.1_source.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_source.tar.gz) | 708.4 KiB | `native/unknown` |
-| [nfpm_2.49.1_Windows_arm64.zip](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Windows_arm64.zip) | 7.0 MiB | `native/win/arm64` |
-| [nfpm_2.49.1_Windows_arm64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Windows_arm64.zip.sbom.json) | 122.0 KiB | `native/win/arm64` |
-| [nfpm_2.49.1_Windows_x86_64.zip](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Windows_x86_64.zip) | 7.9 MiB | `native/win/x64` |
-| [nfpm_2.49.1_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Windows_x86_64.zip.sbom.json) | 122.1 KiB | `native/win/x64` |
-| [nfpm_2.49.1_x86_64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_x86_64.apk) | 8.0 MiB | `other` |
+| [checksums.txt](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/checksums.txt) | 2.7 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/checksums.txt.sigstore.json) | 9.7 KiB | `other` |
+| [nfpm-2.49.2-1.aarch64.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm-2.49.2-1.aarch64.rpm) | 7.1 MiB | `runtime/rpm/aarch64` |
+| [nfpm-2.49.2-1.ppc64le.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm-2.49.2-1.ppc64le.rpm) | 7.1 MiB | `runtime/rpm/ppc64le` |
+| [nfpm-2.49.2-1.s390x.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm-2.49.2-1.s390x.rpm) | 7.7 MiB | `runtime/rpm/s390x` |
+| [nfpm-2.49.2-1.x86_64.rpm](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm-2.49.2-1.x86_64.rpm) | 7.9 MiB | `runtime/rpm/x86_64` |
+| [nfpm_2.49.2_aarch64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_aarch64.apk) | 7.2 MiB | `other` |
+| [nfpm_2.49.2_amd64.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_amd64.deb) | 7.7 MiB | `runtime/deb/amd64` |
+| [nfpm_2.49.2_arm64.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_arm64.deb) | 6.9 MiB | `runtime/deb/arm64` |
+| [nfpm_2.49.2_Darwin_arm64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_arm64.tar.gz) | 7.2 MiB | `native/darwin/arm64` |
+| [nfpm_2.49.2_Darwin_arm64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_arm64.tar.gz.sbom.json) | 119.0 KiB | `native/darwin/arm64` |
+| [nfpm_2.49.2_Darwin_x86_64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_x86_64.tar.gz) | 7.8 MiB | `native/darwin/x64` |
+| [nfpm_2.49.2_Darwin_x86_64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_x86_64.tar.gz.sbom.json) | 119.1 KiB | `native/darwin/x64` |
+| [nfpm_2.49.2_Linux_arm64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_arm64.tar.gz) | 6.9 MiB | `native/linux/arm64` |
+| [nfpm_2.49.2_Linux_arm64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_arm64.tar.gz.sbom.json) | 119.0 KiB | `native/linux/arm64` |
+| [nfpm_2.49.2_Linux_ppc64le.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_ppc64le.tar.gz) | 7.0 MiB | `native/unknown` |
+| [nfpm_2.49.2_Linux_ppc64le.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_ppc64le.tar.gz.sbom.json) | 119.1 KiB | `other` |
+| [nfpm_2.49.2_Linux_s390x.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_s390x.tar.gz) | 7.4 MiB | `native/unknown` |
+| [nfpm_2.49.2_Linux_s390x.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_s390x.tar.gz.sbom.json) | 119.0 KiB | `other` |
+| [nfpm_2.49.2_Linux_x86_64.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_x86_64.tar.gz) | 7.7 MiB | `native/linux/x64` |
+| [nfpm_2.49.2_Linux_x86_64.tar.gz.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_x86_64.tar.gz.sbom.json) | 119.0 KiB | `native/linux/x64` |
+| [nfpm_2.49.2_ppc64el.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_ppc64el.deb) | 7.0 MiB | `runtime/deb/ppc64el` |
+| [nfpm_2.49.2_ppc64le.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_ppc64le.apk) | 7.2 MiB | `other` |
+| [nfpm_2.49.2_s390x.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_s390x.apk) | 7.8 MiB | `other` |
+| [nfpm_2.49.2_s390x.deb](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_s390x.deb) | 7.4 MiB | `runtime/deb/s390x` |
+| [nfpm_2.49.2_source.tar.gz](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_source.tar.gz) | 708.6 KiB | `native/unknown` |
+| [nfpm_2.49.2_Windows_arm64.zip](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_arm64.zip) | 7.0 MiB | `native/win/arm64` |
+| [nfpm_2.49.2_Windows_arm64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_arm64.zip.sbom.json) | 122.0 KiB | `native/win/arm64` |
+| [nfpm_2.49.2_Windows_x86_64.zip](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_x86_64.zip) | 7.9 MiB | `native/win/x64` |
+| [nfpm_2.49.2_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_x86_64.zip.sbom.json) | 122.1 KiB | `native/win/x64` |
+| [nfpm_2.49.2_x86_64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_x86_64.apk) | 8.0 MiB | `other` |
 
 ## Improve this data
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:40:31Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:19:04Z._
