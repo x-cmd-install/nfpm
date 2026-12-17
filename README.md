@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,713 · **Forks**: 197 · **Open issues**: 243 · **Contributors**: 98
+- **Stars**: 2,714 · **Forks**: 198 · **Open issues**: 243 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 809 · **Open PRs**: 20 · **Closed issues**: 235 · **Open issues**: 8 · **Commits**: 1385
+- **Releases**: 167 · **Merged PRs**: 809 · **Open PRs**: 23 · **Closed issues**: 235 · **Open issues**: 8 · **Commits**: 1385
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 2 | 27 | 11 | 2 | 4 | 28 |
-| last60d | 2026-10-17 | 3 | 52 | 13 | 4 | 4 | 53 |
-| 90d | 2026-09-17 | 4 | 66 | 16 | 6 | 4 | 75 |
-| last180d | 2026-06-19 | 5 | 96 | 17 | 11 | 4 | 108 |
-| 360d | 2025-12-21 | 14 | 159 | 19 | 25 | 5 | 216 |
-| last720d | 2024-12-26 | 24 | 245 | 19 | 42 | 5 | 354 |
+| 30d | 2026-11-17 | 2 | 27 | 14 | 2 | 4 | 28 |
+| last60d | 2026-10-18 | 3 | 51 | 16 | 4 | 4 | 53 |
+| 90d | 2026-09-18 | 4 | 66 | 19 | 6 | 4 | 75 |
+| last180d | 2026-06-20 | 5 | 96 | 20 | 11 | 4 | 108 |
+| 360d | 2025-12-22 | 14 | 156 | 22 | 25 | 5 | 216 |
+| last720d | 2024-12-27 | 24 | 245 | 22 | 42 | 5 | 354 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T13:02:29Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T08:24:42Z._
