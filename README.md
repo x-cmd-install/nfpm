@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 810 · **Open PRs**: 23 · **Closed issues**: 235 · **Open issues**: 9 · **Commits**: 1386
+- **Releases**: 167 · **Merged PRs**: 810 · **Open PRs**: 25 · **Closed issues**: 235 · **Open issues**: 9 · **Commits**: 1386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 26 | 12 | 2 | 5 | 24 |
-| last60d | 2026-10-22 | 3 | 49 | 16 | 4 | 5 | 50 |
-| 90d | 2026-09-22 | 4 | 66 | 19 | 6 | 5 | 76 |
-| last180d | 2026-06-24 | 4 | 93 | 20 | 10 | 5 | 103 |
-| 360d | 2025-12-26 | 13 | 157 | 22 | 25 | 6 | 216 |
-| last720d | 2024-12-31 | 24 | 246 | 22 | 42 | 6 | 355 |
+| 30d | 2026-11-22 | 2 | 26 | 14 | 2 | 5 | 24 |
+| last60d | 2026-10-23 | 3 | 49 | 18 | 4 | 5 | 50 |
+| 90d | 2026-09-23 | 4 | 66 | 21 | 5 | 5 | 76 |
+| last180d | 2026-06-25 | 4 | 92 | 22 | 10 | 5 | 103 |
+| 360d | 2025-12-27 | 13 | 157 | 24 | 25 | 6 | 216 |
+| last720d | 2025-01-01 | 24 | 245 | 24 | 42 | 6 | 355 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:49:16Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:01:15Z._
