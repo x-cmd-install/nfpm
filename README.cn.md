@@ -48,22 +48,22 @@ x install nfpm
 
 ## 流行度
 
-- **Star**: 2,714 · **Fork**: 199 · **开放 issue**: 245 · **贡献者**: 98
+- **Star**: 2,715 · **Fork**: 200 · **开放 issue**: 245 · **贡献者**: 98
 
 ## 累计统计
 
-- **发布数**: 167 · **已合并 PR**: 810 · **开放 PR**: 26 · **已关闭 issue**: 235 · **开放 issue**: 10 · **提交数**: 1386
+- **发布数**: 167 · **已合并 PR**: 810 · **开放 PR**: 27 · **已关闭 issue**: 235 · **开放 issue**: 10 · **提交数**: 1386
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 23 | 15 | 2 | 6 | 24 |
-| last60d | 2026-10-25 | 3 | 49 | 19 | 4 | 6 | 50 |
-| 90d | 2026-09-25 | 4 | 66 | 22 | 5 | 6 | 76 |
-| last180d | 2026-06-27 | 4 | 92 | 23 | 10 | 6 | 103 |
-| 360d | 2025-12-29 | 13 | 156 | 25 | 25 | 7 | 216 |
-| last720d | 2025-01-03 | 24 | 245 | 25 | 42 | 7 | 354 |
+| 30d | 2026-11-25 | 2 | 23 | 15 | 2 | 5 | 24 |
+| last60d | 2026-10-26 | 3 | 45 | 20 | 4 | 6 | 50 |
+| 90d | 2026-09-26 | 4 | 66 | 23 | 5 | 6 | 76 |
+| last180d | 2026-06-28 | 4 | 92 | 24 | 10 | 6 | 103 |
+| 360d | 2025-12-30 | 13 | 156 | 26 | 25 | 7 | 216 |
+| last720d | 2025-01-04 | 24 | 245 | 26 | 42 | 7 | 354 |
 
 ## Release 资产
 
@@ -101,17 +101,6 @@ x install nfpm
 | [nfpm_2.49.2_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_x86_64.zip.sbom.json) | 122.1 KiB | `native/win/x64` |
 | [nfpm_2.49.2_x86_64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_x86_64.apk) | 8.0 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/nfpm) 上共有 **34** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**23** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `2.49.2` | ✅ latest |
-| Nix unstable | `2.49.1` | ⚠️ outdated |
-| Alpine edge | `2.48.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.49.2` | ✅ latest |
-
 ## 改进这些数据
 
 nfpm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nfpm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -121,4 +110,4 @@ nfpm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:16:20Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:16:58Z._

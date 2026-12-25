@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,714 · **Forks**: 199 · **Open issues**: 245 · **Contributors**: 98
+- **Stars**: 2,715 · **Forks**: 200 · **Open issues**: 245 · **Contributors**: 98
 
 ## Totals (cumulative)
 
-- **Releases**: 167 · **Merged PRs**: 810 · **Open PRs**: 26 · **Closed issues**: 235 · **Open issues**: 10 · **Commits**: 1386
+- **Releases**: 167 · **Merged PRs**: 810 · **Open PRs**: 27 · **Closed issues**: 235 · **Open issues**: 10 · **Commits**: 1386
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 23 | 15 | 2 | 6 | 24 |
-| last60d | 2026-10-25 | 3 | 49 | 19 | 4 | 6 | 50 |
-| 90d | 2026-09-25 | 4 | 66 | 22 | 5 | 6 | 76 |
-| last180d | 2026-06-27 | 4 | 92 | 23 | 10 | 6 | 103 |
-| 360d | 2025-12-29 | 13 | 156 | 25 | 25 | 7 | 216 |
-| last720d | 2025-01-03 | 24 | 245 | 25 | 42 | 7 | 354 |
+| 30d | 2026-11-25 | 2 | 23 | 15 | 2 | 5 | 24 |
+| last60d | 2026-10-26 | 3 | 45 | 20 | 4 | 6 | 50 |
+| 90d | 2026-09-26 | 4 | 66 | 23 | 5 | 6 | 76 |
+| last180d | 2026-06-28 | 4 | 92 | 24 | 10 | 6 | 103 |
+| 360d | 2025-12-30 | 13 | 156 | 26 | 25 | 7 | 216 |
+| last720d | 2025-01-04 | 24 | 245 | 26 | 42 | 7 | 354 |
 
 ## Release assets
 
@@ -101,17 +101,6 @@ Lowest-scoring checks:
 | [nfpm_2.49.2_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_x86_64.zip.sbom.json) | 122.1 KiB | `native/win/x64` |
 | [nfpm_2.49.2_x86_64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_x86_64.apk) | 8.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/nfpm). **10** are ✅ on the latest upstream release, **23** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.49.2` | ✅ latest |
-| Nix unstable | `2.49.1` | ⚠️ outdated |
-| Alpine edge | `2.48.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.49.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nfpm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:16:20Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:16:57Z._
