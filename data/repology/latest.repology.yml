@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: nfpm
+  visiblename: nfpm
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Simple deb and rpm packager
 - repo: alpine_3_18
   subrepo: community
   srcname: nfpm
@@ -264,13 +271,6 @@
   version: 2.49.2
   origversion: null
   status: newest
-  summary: Simple deb and rpm packager
-- repo: homebrew
-  srcname: nfpm
-  visiblename: nfpm
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Simple deb and rpm packager
 - repo: macports
   srcname: sysutils/nfpm
