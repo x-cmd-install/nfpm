@@ -26,11 +26,11 @@ Total: **25,356** lines of code across **163** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7 / 10**
+Overall score: **6.9 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 4/13 approved changesets -- score normalized to 3
+- **Code-Review** (1/10) — Found 1/9 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,718 · **Forks**: 200 · **Open issues**: 245 · **Contributors**: 98
+- **Stars**: 2,719 · **Forks**: 200 · **Open issues**: 245 · **Contributors**: 98
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 24 | 12 | 1 | 2 | 20 |
-| last60d | 2026-10-30 | 3 | 46 | 20 | 3 | 6 | 49 |
-| 90d | 2026-09-30 | 4 | 64 | 23 | 5 | 6 | 74 |
-| last180d | 2026-07-02 | 4 | 92 | 24 | 10 | 6 | 102 |
-| 360d | 2026-01-03 | 13 | 158 | 26 | 25 | 7 | 218 |
-| last720d | 2025-01-08 | 24 | 247 | 26 | 42 | 7 | 356 |
+| 30d | 2026-11-30 | 2 | 21 | 12 | 1 | 2 | 20 |
+| last60d | 2026-10-31 | 3 | 46 | 20 | 2 | 6 | 49 |
+| 90d | 2026-10-01 | 4 | 64 | 23 | 5 | 6 | 74 |
+| last180d | 2026-07-03 | 4 | 92 | 24 | 10 | 6 | 102 |
+| 360d | 2026-01-04 | 13 | 158 | 26 | 25 | 7 | 218 |
+| last720d | 2025-01-09 | 24 | 247 | 26 | 42 | 7 | 356 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:18:32Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:42:07Z._

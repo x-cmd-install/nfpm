@@ -26,11 +26,11 @@ x install nfpm
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7 / 10**
+总评分: **6.9 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 4/13 approved changesets -- score normalized to 3
+- **Code-Review** (1/10) — Found 1/9 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -48,7 +48,7 @@ x install nfpm
 
 ## 流行度
 
-- **Star**: 2,718 · **Fork**: 200 · **开放 issue**: 245 · **贡献者**: 98
+- **Star**: 2,719 · **Fork**: 200 · **开放 issue**: 245 · **贡献者**: 98
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install nfpm
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 2 | 24 | 12 | 1 | 2 | 20 |
-| last60d | 2026-10-30 | 3 | 46 | 20 | 3 | 6 | 49 |
-| 90d | 2026-09-30 | 4 | 64 | 23 | 5 | 6 | 74 |
-| last180d | 2026-07-02 | 4 | 92 | 24 | 10 | 6 | 102 |
-| 360d | 2026-01-03 | 13 | 158 | 26 | 25 | 7 | 218 |
-| last720d | 2025-01-08 | 24 | 247 | 26 | 42 | 7 | 356 |
+| 30d | 2026-11-30 | 2 | 21 | 12 | 1 | 2 | 20 |
+| last60d | 2026-10-31 | 3 | 46 | 20 | 2 | 6 | 49 |
+| 90d | 2026-10-01 | 4 | 64 | 23 | 5 | 6 | 74 |
+| last180d | 2026-07-03 | 4 | 92 | 24 | 10 | 6 | 102 |
+| 360d | 2026-01-04 | 13 | 158 | 26 | 25 | 7 | 218 |
+| last720d | 2025-01-09 | 24 | 247 | 26 | 42 | 7 | 356 |
 
 ## Release 资产
 
@@ -110,4 +110,4 @@ nfpm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:18:32Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:42:08Z._
