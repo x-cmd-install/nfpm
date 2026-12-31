@@ -1,10 +1,16 @@
-- repo: homebrew
-  srcname: nfpm
-  visiblename: nfpm
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Simple deb and rpm packager
+- repo: aur
+  srcname: nfpm-bin
+  binname: nfpm-bin
+  visiblename: nfpm-bin
+  version: 2.49.2
+  origversion: 2.49.2-1
+  status: newest
+  summary: nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go.
+  maintainers:
+    - ldez@aur
+    - caarlos0@aur
+  licenses:
+    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: nfpm
@@ -232,19 +238,6 @@
     - caarlos0@aur
   licenses:
     - MIT
-- repo: aur
-  srcname: nfpm-bin
-  binname: nfpm-bin
-  visiblename: nfpm-bin
-  version: 2.49.2
-  origversion: 2.49.2-1
-  status: newest
-  summary: nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go.
-  maintainers:
-    - ldez@aur
-    - caarlos0@aur
-  licenses:
-    - MIT
 - repo: freebsd
   srcname: archivers/nfpm
   binname: nfpm
@@ -271,6 +264,13 @@
   version: 2.49.2
   origversion: null
   status: newest
+  summary: Simple deb and rpm packager
+- repo: homebrew
+  srcname: nfpm
+  visiblename: nfpm
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Simple deb and rpm packager
 - repo: macports
   srcname: sysutils/nfpm
@@ -361,9 +361,9 @@
 - repo: nix_unstable
   srcname: nfpm
   visiblename: nfpm
-  version: 2.49.1
+  version: 2.49.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Simple deb and rpm packager written in Go
   maintainers:
     - techknowlogick@gitea.com
