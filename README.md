@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 20 | 13 | 1 | 3 | 20 |
-| last60d | 2026-11-01 | 3 | 46 | 21 | 2 | 7 | 49 |
-| 90d | 2026-10-02 | 4 | 64 | 24 | 4 | 7 | 74 |
-| last180d | 2026-07-04 | 4 | 92 | 25 | 10 | 7 | 102 |
-| 360d | 2026-01-05 | 13 | 158 | 27 | 25 | 8 | 218 |
-| last720d | 2025-01-10 | 24 | 246 | 27 | 42 | 8 | 356 |
+| 30d | 2026-12-02 | 2 | 20 | 13 | 1 | 3 | 20 |
+| last60d | 2026-11-02 | 3 | 44 | 21 | 2 | 7 | 49 |
+| 90d | 2026-10-03 | 4 | 64 | 24 | 4 | 7 | 74 |
+| last180d | 2026-07-05 | 4 | 92 | 25 | 10 | 7 | 102 |
+| 360d | 2026-01-06 | 13 | 158 | 27 | 25 | 8 | 218 |
+| last720d | 2025-01-11 | 24 | 246 | 27 | 42 | 8 | 351 |
 
 ## Release assets
 
@@ -101,17 +101,6 @@ Lowest-scoring checks:
 | [nfpm_2.49.2_Windows_x86_64.zip.sbom.json](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Windows_x86_64.zip.sbom.json) | 122.1 KiB | `native/win/x64` |
 | [nfpm_2.49.2_x86_64.apk](https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_x86_64.apk) | 8.0 MiB | `other` |
 
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/nfpm). **11** are ✅ on the latest upstream release, **22** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.49.2` | ✅ latest |
-| Nix unstable | `2.49.2` | ✅ latest |
-| Alpine edge | `2.48.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.49.2` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nfpm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -121,4 +110,4 @@ Install metadata for nfpm lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:38:14Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:06:07Z._
